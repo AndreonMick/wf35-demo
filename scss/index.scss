@@ -1,0 +1,23 @@
+@import "variables";
+@import "footer";
+
+h1{
+  color: $color1;
+  background-color: $color1-complement;
+}
+
+h2 {
+
+  color: $color1-light;
+  background-color: $color1-dark;
+}
+
+@import "responsive";
+
+a{
+
+  color: $color1;
+  &:hover, &:visited{
+    color: $color1-dark;
+  }
+}

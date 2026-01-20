@@ -1,0 +1,15 @@
+@media (max-width: $breackpoint-sm) {
+body{
+  background-color: black;
+}
+  h2{
+    color: $color1-dark;
+  }
+}
+
+@media (max-width: $breackpoint-md) {
+
+  h2{
+    color: $color1-light;
+  }
+}
