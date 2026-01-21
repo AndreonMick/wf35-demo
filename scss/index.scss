@@ -30,32 +30,62 @@ a{
 
 }
 
+// Formulaire
 .form-group {
   margin-bottom: 20px;
 
   label {
-      display: block;
-      margin-bottom: 8px;
-      color: $text-medium;
-      font-weight: 500;
+    display: block;
+    margin-bottom: 8px;
+    color: $color1-dark;
+    font-weight: 500;
   }
 
   input, textarea {
-      width: 100%;
-      padding: 12px;
-      border: 2px solid $border-color;
-      border-radius: 5px;
-      font-size: 16px;
-      transition: border-color 0.3s;
+    width: 100%;
+    padding: 12px;
+    border: 2px solid $color1-light;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s;
 
-      &:focus {
-          outline: none;
-          border-color: $primary-color;
-      }
+    &:focus {
+      outline: none;
+      border-color: $color1;
+    }
   }
 
   textarea {
-      resize: vertical;
-      min-height: 120px;
+    resize: vertical;
+    min-height: 120px;
+  }
+}
+
+// Bouton CTA
+.cta-button {
+  width: 100%;
+  padding: 15px;
+  background-color: $color1;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: $color1-dark;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+
+  @include respond-min($breackpoint-sm){
+    font-size: 20px;
+    padding: 18px;
   }
 }
