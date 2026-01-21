@@ -1,18 +1,25 @@
 @import "variables";
 @import "footer";
-
+@import "mixins";
 h1{
   color: $color1;
   background-color: $color1-complement;
+  @include respond-min($breackpoint-sm){
+    background-color: red;
+    color: rgb(242, 253, 247);
+  }
 }
 
 h2 {
 
   color: $color1-light;
   background-color: $color1-dark;
+  @include respond-min($breackpoint-sm){
+    background-color: green;
+    font-size: 40px;
+  }
 }
 
-@import "responsive";
 
 a{
 
